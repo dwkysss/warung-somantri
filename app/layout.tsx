@@ -11,8 +11,14 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "Warung Somantri",
-  description: "Aplikasi pencatatan stok dan hutang warung",
-  manifest: "/manifest.json",
+  description: "Pencatatan kasbon dan barang warung",
+  manifest: "/manifest.json", // <-- Ini yang memanggil file PWA tadi
+  themeColor: "#2563eb", // <-- Warna background atas (status bar) di HP
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "Warung Somantri",
+  },
 };
 
 export default function RootLayout({
